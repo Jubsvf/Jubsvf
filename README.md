@@ -1,17 +1,11 @@
-# Olá, eu sou a Julia Vieira 👋
+Olá, eu sou a Julia Vieira 👋
+🌱 Estagiária em SHE na Louis Dreyfus | Engenheira de Software em Formação
+Focada em unir os conhecimentos lógicos e analíticos da Engenharia de Software com a vivência corporativa e otimização de processos. Atualmente, estou em um momento de exploração, definindo meus próximos focos de estudo para alavancar minha carreira no desenvolvimento.
 
-### 📊 Aspirante a Analista de Dados | Engenheira de Software em Formação
-Focada em transformar grandes volumes de dados em decisões estratégicas. Atualmente unindo conhecimentos de Engenharia de Software com ferramentas de BI e análise preditiva.
+🛠️ O que estou fazendo agora:
+🏭 Estágio em SHE (Segurança, Saúde e Meio Ambiente) na Louis Dreyfus: Vivência corporativa, apoio aos processos da área e organização de informações.
 
----
-
-### 🛠️ No que estou focada agora:
-- 📈 **Data Analytics:** Desenvolvimento de dashboards interativos e relatórios no **Power BI** e **Excel**.
-- 🐍 **Python para Dados:** Manipulação e limpeza de dados com foco em automação.
-- 🔭 **Assistente de Integração na Libe Sales:** Otimizando processos e fluxos utilizando **IA** e **Bitrix24**.
-- 🎮 **Iniciação Científica:** Desenvolvendo um projeto de Game Quiz no Scratch focado em lógica e engajamento.
-
----
+🧭 Explorando novos horizontes: Em fase de pesquisa e planejamento de roadmap para definir as próximas tecnologias que vou aprofundar (avaliando caminhos de desenvolvimento como Java, mobile com Flutter ou maior aprofundamento em Dados).
 
 ### 🚀 Stack de Dados & Ferramentas:
 
