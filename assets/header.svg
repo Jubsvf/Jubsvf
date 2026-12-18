@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360" role="img" aria-labelledby="title desc">
+  <title id="title">Júlia Vieira — Gestão de projetos, processos, dados e IA</title>
+  <desc id="desc">Cabeçalho verde musgo do perfil de Júlia Vieira, com a assinatura Tecnologia além do código.</desc>
+  <style>
+    .eyebrow { font: 600 17px ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; letter-spacing: 4px; fill: #A9C29A; }
+    .name { font: 700 78px Georgia, 'Times New Roman', serif; fill: #F5F1E6; }
+    .role { font: 600 30px Inter, ui-sans-system, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif; fill: #E3EBDD; }
+    .meta { font: 400 20px Inter, ui-sans-system, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif; fill: #A9C29A; }
+    .signature { font: italic 600 24px Georgia, 'Times New Roman', serif; fill: #C6D870; }
+    .monogram { font: 700 64px Georgia, 'Times New Roman', serif; fill: #F5F1E6; }
+    .fade { opacity: 0; animation: fadeUp .9s cubic-bezier(.22,1,.36,1) forwards; }
+    .d1 { animation-delay: .10s; } .d2 { animation-delay: .25s; } .d3 { animation-delay: .42s; }
+    .d4 { animation-delay: .58s; } .d5 { animation-delay: .74s; }
+    .line { transform-origin: 72px 252px; transform: scaleX(0); animation: drawLine 1.1s .55s cubic-bezier(.22,1,.36,1) forwards; }
+    .topo { fill: none; stroke: #6F8F5A; stroke-width: 1.4; opacity: .34; stroke-dasharray: 7 10; animation: drift 14s linear infinite; }
+    .orbit { transform-origin: 972px 180px; animation: spin 26s linear infinite; }
+    .pulse { animation: pulse 3.2s ease-in-out infinite; }
+    @keyframes fadeUp { from { opacity: 0; transform: translateY(16px); } to { opacity: 1; transform: translateY(0); } }
+    @keyframes drawLine { to { transform: scaleX(1); } }
+    @keyframes drift { to { stroke-dashoffset: -340; } }
+    @keyframes spin { to { transform: rotate(360deg); } }
+    @keyframes pulse { 0%,100% { opacity: .45; } 50% { opacity: 1; } }
+    @media (prefers-reduced-motion: reduce) {
+      .fade, .line { opacity: 1; transform: none; animation: none; }
+      .topo, .orbit, .pulse { animation: none; }
+    }
+  </style>
+
+  <rect width="1200" height="360" rx="24" fill="#14261A"/>
+  <rect x="18" y="18" width="1164" height="324" rx="18" fill="none" stroke="#435C36" stroke-width="1.5"/>
+
+  <path class="topo" d="M760 360 C830 285 880 330 940 260 C1000 190 1060 235 1200 145"/>
+  <path class="topo" d="M720 360 C800 250 870 300 945 215 C1020 130 1090 175 1200 85"/>
+  <path class="topo" d="M815 360 C875 300 925 330 985 275 C1045 220 1110 250 1200 190"/>
+
+  <g fill="#435C36" opacity=".65">
+    <circle cx="72" cy="316" r="3"/><circle cx="104" cy="316" r="3"/><circle cx="136" cy="316" r="3"/>
+    <circle cx="168" cy="316" r="3"/><circle cx="200" cy="316" r="3"/><circle cx="232" cy="316" r="3"/>
+  </g>
+
+  <text class="eyebrow fade d1" x="72" y="72">@VIEIRAS.TECH</text>
+  <text class="name fade d2" x="68" y="150">Júlia Vieira</text>
+  <text class="role fade d3" x="72" y="198">Gestão de projetos, processos, dados &amp; IA</text>
+  <text class="meta fade d4" x="72" y="232">Engenharia de Software · UniRV&#160;&#160;|&#160;&#160;Estagiária de SHE · Louis Dreyfus Company</text>
+  <rect class="line" x="72" y="250" width="430" height="4" rx="2" fill="#C6D870"/>
+  <text class="signature fade d5" x="72" y="292">Tecnologia além do código</text>
+
+  <g class="fade d3">
+    <circle cx="972" cy="180" r="112" fill="#1E3524" stroke="#435C36" stroke-width="1.5"/>
+    <g class="orbit">
+      <circle cx="972" cy="180" r="92" fill="none" stroke="#A9C29A" stroke-width="1.5" stroke-dasharray="4 9" opacity=".8"/>
+      <circle class="pulse" cx="972" cy="88" r="6" fill="#C6D870"/>
+      <circle cx="1064" cy="180" r="4" fill="#A9C29A"/>
+      <circle cx="880" cy="180" r="4" fill="#6F8F5A"/>
+    </g>
+    <text class="monogram" x="972" y="202" text-anchor="middle">JV</text>
+  </g>
+</svg>

@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="24" viewBox="0 0 1200 24" role="img" aria-label="Divisor decorativo verde">
+  <style>
+    .dot { animation: travel 7s cubic-bezier(.45,0,.55,1) infinite alternate; }
+    @keyframes travel { from { transform: translateX(0); } to { transform: translateX(1128px); } }
+    @media (prefers-reduced-motion: reduce) { .dot { animation: none; } }
+  </style>
+  <rect x="0" y="11" width="1200" height="2" rx="1" fill="#435C36"/>
+  <circle class="dot" cx="36" cy="12" r="6" fill="#C6D870"/>
+</svg>
