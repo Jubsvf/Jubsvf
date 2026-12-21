@@ -30,54 +30,13 @@ No estágio, apoio a organização e padronização de informações, checklists
 - **Ponte entre áreas** — traduzo necessidades de usuários, clientes e liderança em requisitos claros para equipes técnicas.
 - **Visibilidade e documentação** — padronizo rotinas, checklists, fluxos e indicadores para facilitar acompanhamento e decisão.
 
-## Projetos em destaque
 
-### [Apollo Tales — Lunar Odyssey](https://github.com/Jubsvf/NASA-Space-APPs-Lunar-Odyssey)
+### [Portfólio](https://julia-vieira.ai.studio)
 
-Projeto em equipe desenvolvido para o NASA Space Apps Challenge 2026, com **2º lugar local**. Transformamos conteúdos históricos da NASA em uma experiência educativa interativa. Minha atuação envolveu organização do escopo, alinhamento de prioridades e acompanhamento da entrega dentro do prazo do hackathon.
-
-`Gestão de escopo` · `Priorização` · `Trabalho em equipe` · `Flutter` · `Flame Engine` · `Firebase`
-
-### UniRead
-
-Plataforma mobile e web de clube do livro universitário, desenvolvida em equipe na UniRV. Organizei backlog, tarefas e entregas no Trello e participei da definição de UI/UX no Figma, conectando experiência do usuário e arquitetura técnica.
-
-`Kanban` · `UI/UX` · `Figma` · `Kotlin` · `PostgreSQL` · `Google Books API`
-
-### Capacitação em IA para Educadores
-
-Projeto de extensão voltado a professores da rede municipal de Rio Verde. Participei da organização do cronograma e do conteúdo, da produção do material de apoio e da condução das aulas.
-
-`Planejamento` · `Conteúdo` · `Capacitação` · `IA aplicada à educação`
-
-### [Desafio Robótico](https://github.com/Jubsvf/IC---Desafio-Rob-tico-Desenvolvimento-de-um-Game-Educativo-Utilizando-a-Ferramenta-Scratch)
-
-Iniciação científica e extensão universitária para ensinar lógica de programação a crianças e adolescentes por meio de um quiz interativo no Scratch, com aplicação prática em aulas aos sábados.
-
-`Planejamento` · `Educação tecnológica` · `Scratch` · `Extensão universitária`
-
-### [Portfólio](https://portifoliojuliavieira.netlify.app)
-
-Meu cartão de visita profissional, com identidade verde musgo, experiências, projetos e ferramentas. Código no repositório [Jubsvf/Portifolio](https://github.com/Jubsvf/Portifolio).
+Meu cartão de visita profissional, com identidade verde musgo, experiências, projetos e ferramentas. 
 
 <img src="./assets/divider.svg" alt="" width="100%">
 
-## Ferramentas e base técnica
-
-**Gestão e organização**  
-Trello · Kanban · Levantamento de requisitos · Notion · Git · GitHub
-
-**Dados e visualização**  
-Power BI · Looker Studio · Indicadores · Padronização de dados
-
-**Design e prototipagem**  
-Figma · Canva
-
-**Inteligência Artificial**  
-IA aplicada a projetos, processos, dados e educação
-
-**Base tecnológica**  
-Engenharia de Software · Lógica de programação · Análise de fluxos · Entendimento técnico para organizar escopo e conversar com equipes de desenvolvimento
 
 ## Atividade
 
